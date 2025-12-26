@@ -1,12 +1,12 @@
 const express = require("express");
 require("dotenv").config();
-// const dbConnect = require("./config/db_connection");
+const dbConnect = require("./config/db_connection");
 // const authRoutes = require("./routes/auth.routes");
 const cors = require("cors");
 const app = express();
 
 //database connection function
-// dbConnect();
+dbConnect();
 const port = process.env.PORT || 5000;
 //MIDDLEWARES
 app.use(express.json());
