@@ -27,7 +27,7 @@
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/asjad/urbannest.git
+    git clone https://github.com/Asjadfaroq/urbannest.git
     cd urbannest
     ```
 
